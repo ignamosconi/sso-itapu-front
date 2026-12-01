@@ -13,7 +13,7 @@
     "test:cov": "vitest run --coverage"
   },
   "dependencies": {
-    "@mantine/core": "^9.4.1",
+    "@mantine/core": "^9.8.2",
     "@mantine/hooks": "^9.4.1",
     "@mantine/modals": "^9.4.1",
     "@mantine/notifications": "^9.4.1",
